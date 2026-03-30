@@ -1,0 +1,399 @@
+[gd_resource type="EditorSettings" format=3]
+
+[sub_resource type="InputEventKey" id="InputEventKey_ugsf5"]
+device = -1
+physical_keycode = 4194326
+
+[sub_resource type="InputEventKey" id="InputEventKey_oeer6"]
+device = -1
+alt_pressed = true
+ctrl_pressed = true
+keycode = 83
+unicode = 115
+
+[sub_resource type="InputEventKey" id="InputEventKey_1x87r"]
+device = -1
+shift_pressed = true
+ctrl_pressed = true
+keycode = 83
+unicode = 83
+
+[sub_resource type="InputEventKey" id="InputEventKey_g0oli"]
+device = -1
+shift_pressed = true
+ctrl_pressed = true
+keycode = 81
+unicode = 81
+
+[sub_resource type="InputEventKey" id="InputEventKey_mda1v"]
+device = -1
+shift_pressed = true
+ctrl_pressed = true
+physical_keycode = 82
+unicode = 82
+
+[sub_resource type="InputEventKey" id="InputEventKey_g0re0"]
+device = -1
+keycode = 4194312
+
+[sub_resource type="InputEventKey" id="InputEventKey_w5muf"]
+device = -1
+alt_pressed = true
+physical_keycode = 4194322
+
+[sub_resource type="InputEventKey" id="InputEventKey_88nw7"]
+device = -1
+alt_pressed = true
+keycode = 4194312
+
+[sub_resource type="InputEventKey" id="InputEventKey_dghuh"]
+device = -1
+alt_pressed = true
+physical_keycode = 4194321
+
+[sub_resource type="InputEventKey" id="InputEventKey_3tno6"]
+device = -1
+alt_pressed = true
+keycode = 4194319
+
+[sub_resource type="InputEventKey" id="InputEventKey_xcir0"]
+device = -1
+ctrl_pressed = true
+physical_keycode = 69
+unicode = 101
+
+[sub_resource type="InputEventKey" id="InputEventKey_iuc3p"]
+device = -1
+alt_pressed = true
+physical_keycode = 51
+unicode = 51
+
+[sub_resource type="InputEventKey" id="InputEventKey_v7t7r"]
+device = -1
+alt_pressed = true
+keycode = 69
+unicode = 101
+
+[sub_resource type="InputEventKey" id="InputEventKey_vmjqi"]
+device = -1
+alt_pressed = true
+physical_keycode = 87
+unicode = 119
+
+[sub_resource type="InputEventKey" id="InputEventKey_bcoym"]
+device = -1
+alt_pressed = true
+physical_keycode = 81
+unicode = 1081
+
+[sub_resource type="InputEventKey" id="InputEventKey_o5ptp"]
+device = -1
+alt_pressed = true
+keycode = 68
+unicode = 100
+
+[sub_resource type="InputEventKey" id="InputEventKey_l83ls"]
+device = -1
+ctrl_pressed = true
+physical_keycode = 68
+unicode = 100
+
+[sub_resource type="InputEventKey" id="InputEventKey_os4ve"]
+device = -1
+alt_pressed = true
+keycode = 67
+unicode = 99
+
+[sub_resource type="InputEventKey" id="InputEventKey_jrlcw"]
+device = -1
+alt_pressed = true
+keycode = 90
+unicode = 122
+
+[sub_resource type="InputEventKey" id="InputEventKey_q52mi"]
+device = -1
+alt_pressed = true
+keycode = 88
+unicode = 120
+
+[sub_resource type="InputEventKey" id="InputEventKey_7b26h"]
+device = -1
+shift_pressed = true
+ctrl_pressed = true
+physical_keycode = 87
+unicode = 87
+
+[sub_resource type="InputEventKey" id="InputEventKey_78eit"]
+device = -1
+physical_keycode = 32
+unicode = 32
+
+[sub_resource type="InputEventKey" id="InputEventKey_mlqtu"]
+device = -1
+physical_keycode = 86
+unicode = 1084
+
+[sub_resource type="InputEventKey" id="InputEventKey_pxu0m"]
+device = -1
+alt_pressed = true
+shift_pressed = true
+physical_keycode = 70
+unicode = 1072
+
+[sub_resource type="InputEventKey" id="InputEventKey_aaig3"]
+device = -1
+alt_pressed = true
+shift_pressed = true
+physical_keycode = 70
+unicode = 1072
+
+[sub_resource type="InputEventKey" id="InputEventKey_ekfc3"]
+device = -1
+alt_pressed = true
+shift_pressed = true
+physical_keycode = 70
+unicode = 1072
+
+[resource]
+interface/editor/editor_language = "ru"
+interface/editor/show_update_spinner = 1
+docks/scene_tree/ask_before_revoking_unique_name = false
+interface/inspector/default_property_name_style = 0
+interface/inspector/default_float_step = 0.0001
+interface/inspector/horizontal_vector2_editing = true
+interface/inspector/resources_to_open_in_new_inspector = "Script,MeshLibrary"
+interface/inspector/default_color_picker_mode = 1
+interface/inspector/default_color_picker_shape = 1
+interface/theme/style = "Classic"
+interface/theme/color_preset = "Custom"
+interface/theme/spacing_preset = "Compact"
+interface/theme/base_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
+interface/theme/accent_color = Color(0.3254902, 0.48235294, 0.72156864, 1)
+interface/theme/contrast = 0.2
+interface/theme/icon_saturation = 0.7
+interface/theme/corner_radius = 3
+interface/theme/base_spacing = 2
+interface/theme/additional_spacing = 2
+interface/scene_tabs/display_close_button = 0
+filesystem/directories/default_project_path = "/home/ancrad/Документы/GODOT/4.0.x/PROJECTS"
+filesystem/file_dialog/show_hidden_files = true
+filesystem/file_dialog/display_mode = 1
+filesystem/import/blender/blender_path = "C:/Program Files/Blender Foundation/Blender 4.5/blender.exe"
+filesystem/import/blender/rpc_port = 0
+docks/filesystem/textfile_extensions = "txt,md,cfg,ini,log,json,yml,yaml,toml,xml,gdextension"
+text_editor/theme/color_theme = "Custom"
+text_editor/theme/highlighting/symbol_color = Color(0.670588, 0.788235, 1, 1)
+text_editor/theme/highlighting/keyword_color = Color(1, 0.439216, 0.52549, 1)
+text_editor/theme/highlighting/control_flow_keyword_color = Color(1, 0.55, 0.8, 1)
+text_editor/theme/highlighting/base_type_color = Color(0.26, 1, 0.76, 1)
+text_editor/theme/highlighting/engine_type_color = Color(0.56, 1, 0.86, 1)
+text_editor/theme/highlighting/user_type_color = Color(0.78, 1, 0.93, 1)
+text_editor/theme/highlighting/comment_color = Color(1, 1, 1, 0.501961)
+text_editor/theme/highlighting/doc_comment_color = Color(0.6, 0.7, 0.8, 0.8)
+text_editor/theme/highlighting/string_color = Color(1, 0.93, 0.63, 1)
+text_editor/theme/highlighting/background_color = Color(0.0494117, 0.0494117, 0.0494117, 1)
+text_editor/theme/highlighting/completion_background_color = Color(0.0705882, 0.0705882, 0.0705882, 1)
+text_editor/theme/highlighting/completion_selected_color = Color(1, 1, 1, 0.07)
+text_editor/theme/highlighting/completion_existing_color = Color(1, 1, 1, 0.14)
+text_editor/theme/highlighting/completion_font_color = Color(0.767647, 0.767647, 0.767647, 1)
+text_editor/theme/highlighting/text_color = Color(0.767647, 0.767647, 0.767647, 1)
+text_editor/theme/highlighting/line_number_color = Color(0.767647, 0.767647, 0.767647, 0.5)
+text_editor/theme/highlighting/safe_line_number_color = Color(0.767647, 0.921176, 0.767647, 0.75)
+text_editor/theme/highlighting/caret_color = Color(1, 1, 1, 1)
+text_editor/theme/highlighting/selection_color = Color(1, 1, 1, 0.156863)
+text_editor/theme/highlighting/brace_mismatch_color = Color(1, 0.47, 0.42, 1)
+text_editor/theme/highlighting/current_line_color = Color(1, 1, 1, 0.07)
+text_editor/theme/highlighting/line_length_guideline_color = Color(0.0705882, 0.0705882, 0.0705882, 1)
+text_editor/theme/highlighting/word_highlighted_color = Color(1, 1, 1, 0.156863)
+text_editor/theme/highlighting/number_color = Color(0.63, 1, 0.88, 1)
+text_editor/theme/highlighting/function_color = Color(0.34, 0.703, 1, 1)
+text_editor/theme/highlighting/member_variable_color = Color(0.71999997, 0.819, 0.9, 1)
+text_editor/theme/highlighting/mark_color = Color(1, 0.47, 0.42, 0.3)
+text_editor/theme/highlighting/breakpoint_color = Color(1, 0.47, 0.42, 1)
+text_editor/theme/highlighting/code_folding_color = Color(1, 1, 1, 0.27)
+text_editor/theme/highlighting/search_result_color = Color(1, 1, 1, 0)
+text_editor/theme/highlighting/search_result_border_color = Color(1, 1, 1, 0.392157)
+text_editor/appearance/guidelines/line_length_guideline_soft_column = 135
+text_editor/appearance/guidelines/line_length_guideline_hard_column = 135
+text_editor/appearance/minimap/minimap_width = 140
+text_editor/behavior/navigation/scroll_past_end_of_file = true
+text_editor/script_list/script_temperature_history_size = 10
+text_editor/script_list/sort_scripts_by = 2
+text_editor/external/exec_path = "C:/Users/New/AppData/Local/Programs/Microsoft VS Code/Code.exe"
+text_editor/external/exec_flags = "{project} --goto {file}:{line}:{col}"
+text_editor/completion/idle_parse_delay = 0.4
+text_editor/completion/auto_brace_complete = false
+text_editor/completion/code_complete_enabled = false
+text_editor/completion/use_single_quotes = true
+text_editor/help/sort_functions_alphabetically = false
+editors/3d_gizmos/gizmo_settings/bone_axis_length = 0.1
+editors/3d/primary_grid_steps = 10
+editors/3d/grid_division_level_max = 1
+editors/3d/grid_division_level_min = -1
+editors/3d/manipulator_gizmo_size = 100
+editors/3d/manipulator_gizmo_opacity = 0.8
+editors/tiles_editor/display_grid = false
+editors/animation/default_animation_step = 0.033333335
+run/bottom_panel/action_on_play = 0
+network/connection/network_mode = 1
+version_control/username = "ancrad"
+version_control/ssh_public_key_path = "C:/Users/New/.ssh/id_ecdsa.pub"
+version_control/ssh_private_key_path = "C:/Users/New/.ssh/id_ecdsa"
+editors/grid_map/palette_min_width = 230
+interface/touchscreen/increase_scrollbar_touch_area = false
+editors/3d_gizmos/gizmo_colors/shape = Color(0.5, 0.7, 1, 1)
+export/android/android_sdk_path = "C:\\Users\\New\\AppData\\Local/Android/Sdk"
+export/android/debug_keystore = "C:/Users/New/AppData/Roaming/Godot/keystores/debug.keystore"
+export/android/debug_keystore_pass = "android"
+export/web/http_port = 8060
+export/web/use_ssl = false
+export/web/ssl_key = ""
+export/web/ssl_certificate = ""
+export/macos/force_builtin_codesign = false
+export/windows/rcedit = "G:/GODOT/PROJECTS/DeadWeight/rcedit-x64.exe"
+export/windows/osslsigncode = ""
+export/windows/wine = ""
+interface/scene_tabs/always_show_close_button = false
+interface/inspector/capitalize_properties = true
+_default_feature_profile = ""
+_use_favorites_root_selection = false
+interface/editors/default_signal_callback_name = "_on_{node_name}_{signal_name}"
+network/debug_adapter/request_timeout = 1000
+editors/3d_gizmos/gizmo_colors/path = Color(0.501961, 0.501961, 1, 1)
+editors/grid_map/editor_side = 1
+export/macos/rcodesign = ""
+export/web/tls_key = ""
+export/web/tls_certificate = ""
+export/android/java_sdk_path = ""
+_editor_settings_advanced_mode = true
+_project_settings_advanced_mode = true
+_export_template_download_directory = "C:/Users/New/AppData/Roaming/Godot/export_templates"
+_script_setup_use_script_templates = true
+export/windows/signtool = ""
+_export_preset_advanced_mode = false
+export/android/scrcpy/screen_size = "1920x1080/120"
+export/macos/actool = ""
+_script_setup_templates_dictionary = {}
+shortcuts = [{
+"name": "editor/save_scene_as",
+"shortcuts": [SubResource("InputEventKey_oeer6")]
+}, {
+"name": "editor/save_all_scenes",
+"shortcuts": [SubResource("InputEventKey_1x87r")]
+}, {
+"name": "editor/file_quit",
+"shortcuts": [SubResource("InputEventKey_g0oli")]
+}, {
+"name": "editor/reload_current_project",
+"shortcuts": [SubResource("InputEventKey_mda1v")]
+}, {
+"name": "editor/take_screenshot",
+"shortcuts": []
+}, {
+"name": "scene_tree/delete_no_confirm",
+"shortcuts": [SubResource("InputEventKey_g0re0")]
+}, {
+"name": "scene_tree/delete",
+"shortcuts": []
+}, {
+"name": "script_text_editor/move_down",
+"shortcuts": [SubResource("InputEventKey_w5muf")]
+}, {
+"name": "script_text_editor/delete_line",
+"shortcuts": [SubResource("InputEventKey_88nw7")]
+}, {
+"name": "script_text_editor/indent",
+"shortcuts": [SubResource("InputEventKey_dghuh")]
+}, {
+"name": "script_text_editor/unindent",
+"shortcuts": [SubResource("InputEventKey_3tno6")]
+}, {
+"name": "script_text_editor/toggle_comment",
+"shortcuts": [SubResource("InputEventKey_xcir0"), SubResource("InputEventKey_iuc3p")]
+}, {
+"name": "script_text_editor/toggle_fold_line",
+"shortcuts": [SubResource("InputEventKey_v7t7r")]
+}, {
+"name": "script_text_editor/fold_all_lines",
+"shortcuts": [SubResource("InputEventKey_vmjqi")]
+}, {
+"name": "script_text_editor/unfold_all_lines",
+"shortcuts": [SubResource("InputEventKey_bcoym")]
+}, {
+"name": "script_text_editor/duplicate_selection",
+"shortcuts": [SubResource("InputEventKey_o5ptp"), SubResource("InputEventKey_l83ls")]
+}, {
+"name": "script_text_editor/duplicate_lines",
+"shortcuts": []
+}, {
+"name": "script_text_editor/toggle_word_wrap",
+"shortcuts": []
+}, {
+"name": "script_text_editor/convert_indent_to_spaces",
+"shortcuts": []
+}, {
+"name": "script_text_editor/convert_indent_to_tabs",
+"shortcuts": []
+}, {
+"name": "script_text_editor/auto_indent",
+"shortcuts": []
+}, {
+"name": "script_text_editor/goto_next_bookmark",
+"shortcuts": []
+}, {
+"name": "script_text_editor/goto_previous_bookmark",
+"shortcuts": []
+}, {
+"name": "script_text_editor/goto_function",
+"shortcuts": []
+}, {
+"name": "script_text_editor/goto_line",
+"shortcuts": []
+}, {
+"name": "script_text_editor/goto_next_breakpoint",
+"shortcuts": []
+}, {
+"name": "script_text_editor/goto_previous_breakpoint",
+"shortcuts": []
+}, {
+"name": "script_text_editor/convert_to_uppercase",
+"shortcuts": [SubResource("InputEventKey_os4ve")]
+}, {
+"name": "script_text_editor/convert_to_lowercase",
+"shortcuts": [SubResource("InputEventKey_jrlcw")]
+}, {
+"name": "script_text_editor/capitalize",
+"shortcuts": [SubResource("InputEventKey_q52mi")]
+}, {
+"name": "editor/quit_to_project_list",
+"shortcuts": [SubResource("InputEventKey_7b26h")]
+}, {
+"name": "editor/close_scene",
+"shortcuts": []
+}, {
+"name": "script_text_editor/replace_in_files",
+"shortcuts": []
+}, {
+"name": "script_text_editor/trim_trailing_whitespace",
+"shortcuts": []
+}, {
+"name": "spatial_editor/freelook_up",
+"shortcuts": [SubResource("InputEventKey_78eit")]
+}, {
+"name": "spatial_editor/freelook_down",
+"shortcuts": [SubResource("InputEventKey_mlqtu")]
+}, {
+"name": "scene_tree/show_in_file_system",
+"shortcuts": [SubResource("InputEventKey_pxu0m")]
+}, {
+"name": "property_editor/show_in_filesystem",
+"shortcuts": [SubResource("InputEventKey_aaig3")]
+}, {
+"name": "script_editor/show_in_file_system",
+"shortcuts": [SubResource("InputEventKey_ekfc3")]
+}]
+builtin_action_overrides = [{
+"events": [SubResource("InputEventKey_ugsf5")],
+"name": "ui_text_completion_query"
+}]
+metadata/script_setup_use_script_templates = false
